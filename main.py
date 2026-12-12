@@ -35,7 +35,7 @@ def delete_task():
         return
 
     try:
-        choice = int(input("Enter task number to delete"))
+        choice = int(input("Enter task number to delete:"))
 
         with open(FILE_NAME,"r") as f:
             tasks = f.readlines()
