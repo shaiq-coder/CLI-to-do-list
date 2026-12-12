@@ -36,14 +36,14 @@ This project demonstrates practical data persistence using File I/O operations w
 
 ## 📸 Screenshots
 
-### 1. Application Menu
+### 1. Viewing Tasks
 ![Application Menu](3.%20screenshots/Screenshot%202026-12-12%20180433.png)
 
 ### 2. Adding Tasks
-![Adding Tasks](3.%20screenshots/Screenshot%202026-12-12%20180515.png)
 
-### 3. Viewing Tasks
+
+### 3. Deleting Tasks
 ![Viewing Tasks](3.%20screenshots/Screenshot%202026-12-12%20180619.png)
 
-### 4. Managing Tasks
+### 4. Exiting
 ![Managing Tasks](3.%20screenshots/Screenshot%202026-12-12%20180638.png)
