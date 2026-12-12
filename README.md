@@ -33,3 +33,17 @@ This project demonstrates practical data persistence using File I/O operations w
    python main.py
    ``
 **Requirements:** Python 3 installed on your system. No external libraries are required.
+
+## 📸 Screenshots
+
+### 1. Application Menu
+![Application Menu](3.%20screenshots/Screenshot%202026-12-12%20180433.png)
+
+### 2. Adding Tasks
+![Adding Tasks](3.%20screenshots/Screenshot%202026-12-12%20180515.png)
+
+### 3. Viewing Tasks
+![Viewing Tasks](3.%20screenshots/Screenshot%202026-12-12%20180619.png)
+
+### 4. Managing Tasks
+![Managing Tasks](3.%20screenshots/Screenshot%202026-12-12%20180638.png)
