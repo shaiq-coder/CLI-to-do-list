@@ -19,6 +19,17 @@ This project demonstrates practical data persistence using File I/O operations w
   * Module imports (`os` for file path verification)
 
 ## ⚙️ How to Run
-1. Clone the repository: `git clone https://github.com/yourusername/CLI-ToDo-App.git`
-2. Navigate to the directory: `cd CLI-ToDo-App`
-3. Run the script: `python todo.py`
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/shaiq-coder/CLI-to-do-list.git
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd CLI-to-do-list
+   ```
+3. Run the application:
+   ```bash
+   python main.py
+   ``
+**Requirements:** Python 3 installed on your system. No external libraries are required.
