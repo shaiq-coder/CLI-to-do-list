@@ -40,7 +40,7 @@ This project demonstrates practical data persistence using File I/O operations w
 ![Application Menu](3.%20screenshots/Screenshot%202026-12-12%20180433.png)
 
 ### 2. Adding Tasks
-
+![Adding Tasks](https://github.com/shaiq-coder/CLI-to-do-list/blob/cfbc9dbaf15f27d0b87e446ee815710cea77fc4f/3.%20screenshots/Screenshot%202026-12-12%20182850.png?raw=true)
 
 ### 3. Deleting Tasks
 ![Viewing Tasks](3.%20screenshots/Screenshot%202026-12-12%20180619.png)
